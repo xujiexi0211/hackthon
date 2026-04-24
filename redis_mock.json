@@ -1,0 +1,348 @@
+{
+  "signals": [
+    {
+      "id": "sig_001",
+      "source": "reddit:r/startups",
+      "author": "founder_ash",
+      "content": "We keep missing product-qualified leads because our team cannot turn social chatter into outreach fast enough.",
+      "intent": "high",
+      "topic": "lead-capture"
+    },
+    {
+      "id": "sig_002",
+      "source": "reddit:r/sales",
+      "author": "revops_kim",
+      "content": "Looking for a way to summarize inbound demand signals and draft personalized follow-ups without building a huge GTM stack.",
+      "intent": "high",
+      "topic": "outreach-automation"
+    },
+    {
+      "id": "sig_003",
+      "source": "reddit:r/marketing",
+      "author": "growth_lee",
+      "content": "Anyone using AI agents to monitor pain points and suggest campaign tests? We need a lightweight workflow, not more tooling.",
+      "intent": "medium",
+      "topic": "ai-gtm-workflows"
+    },
+    {
+      "id": "sig_001",
+      "source": "reddit:r/startups",
+      "author": "founder_ash",
+      "content": "We keep missing product-qualified leads because our team cannot turn social chatter into outreach fast enough.",
+      "intent": "high",
+      "topic": "lead-capture"
+    },
+    {
+      "id": "sig_002",
+      "source": "reddit:r/sales",
+      "author": "revops_kim",
+      "content": "Looking for a way to summarize inbound demand signals and draft personalized follow-ups without building a huge GTM stack.",
+      "intent": "high",
+      "topic": "outreach-automation"
+    },
+    {
+      "id": "sig_003",
+      "source": "reddit:r/marketing",
+      "author": "growth_lee",
+      "content": "Anyone using AI agents to monitor pain points and suggest campaign tests? We need a lightweight workflow, not more tooling.",
+      "intent": "medium",
+      "topic": "ai-gtm-workflows"
+    }
+  ],
+  "actions": [
+    {
+      "signal_id": "sig_001",
+      "strategy": "Prioritize high intent outreach around lead-capture.",
+      "reply_variants": {
+        "A": "Hi founder_ash, your post on lead-capture stood out. Helix can watch demand signals, summarize pain points, and draft outreach in one loop so your team acts before leads go cold.",
+        "B": "Hi founder_ash, you described a common GTM gap: strong signals, weak follow-up speed. Helix turns those signals into prioritized insights and ready-to-send replies."
+      },
+      "selected_reply": "Hi founder_ash, your post on lead-capture stood out. Helix can watch demand signals, summarize pain points, and draft outreach in one loop so your team acts before leads go cold.",
+      "posted": true,
+      "sent_at": "2026-04-24T21:42:32.168084+00:00",
+      "status": "sent"
+    },
+    {
+      "signal_id": "sig_002",
+      "strategy": "Prioritize high intent outreach around outreach-automation.",
+      "reply_variants": {
+        "A": "Hi revops_kim, your post on outreach-automation stood out. Helix can watch demand signals, summarize pain points, and draft outreach in one loop so your team acts before leads go cold.",
+        "B": "Hi revops_kim, you described a common GTM gap: strong signals, weak follow-up speed. Helix turns those signals into prioritized insights and ready-to-send replies."
+      },
+      "selected_reply": "Hi revops_kim, your post on outreach-automation stood out. Helix can watch demand signals, summarize pain points, and draft outreach in one loop so your team acts before leads go cold.",
+      "posted": true,
+      "sent_at": "2026-04-24T21:42:32.168399+00:00",
+      "status": "sent"
+    },
+    {
+      "signal_id": "sig_003",
+      "strategy": "Prioritize medium intent outreach around ai-gtm-workflows.",
+      "reply_variants": {
+        "A": "Hi growth_lee, your post on ai-gtm-workflows stood out. Helix can watch demand signals, summarize pain points, and draft outreach in one loop so your team acts before leads go cold.",
+        "B": "Hi growth_lee, you described a common GTM gap: strong signals, weak follow-up speed. Helix turns those signals into prioritized insights and ready-to-send replies."
+      },
+      "selected_reply": "Hi growth_lee, you described a common GTM gap: strong signals, weak follow-up speed. Helix turns those signals into prioritized insights and ready-to-send replies.",
+      "posted": true,
+      "sent_at": "2026-04-24T21:42:32.168409+00:00",
+      "status": "sent"
+    },
+    {
+      "signal_id": "sig_001",
+      "strategy": "Prioritize high intent outreach around lead-capture.",
+      "reply_variants": {
+        "A": "Hi founder_ash, your post on lead-capture stood out. Helix can watch demand signals, summarize pain points, and draft outreach in one loop so your team acts before leads go cold.",
+        "B": "Hi founder_ash, you described a common GTM gap: strong signals, weak follow-up speed. Helix turns those signals into prioritized insights and ready-to-send replies."
+      },
+      "selected_reply": "Hi founder_ash, your post on lead-capture stood out. Helix can watch demand signals, summarize pain points, and draft outreach in one loop so your team acts before leads go cold.",
+      "posted": true,
+      "sent_at": "2026-04-24T21:43:36.393959+00:00",
+      "status": "sent"
+    },
+    {
+      "signal_id": "sig_002",
+      "strategy": "Prioritize high intent outreach around outreach-automation.",
+      "reply_variants": {
+        "A": "Hi revops_kim, your post on outreach-automation stood out. Helix can watch demand signals, summarize pain points, and draft outreach in one loop so your team acts before leads go cold.",
+        "B": "Hi revops_kim, you described a common GTM gap: strong signals, weak follow-up speed. Helix turns those signals into prioritized insights and ready-to-send replies."
+      },
+      "selected_reply": "Hi revops_kim, your post on outreach-automation stood out. Helix can watch demand signals, summarize pain points, and draft outreach in one loop so your team acts before leads go cold.",
+      "posted": true,
+      "sent_at": "2026-04-24T21:43:36.394530+00:00",
+      "status": "sent"
+    },
+    {
+      "signal_id": "sig_003",
+      "strategy": "Prioritize medium intent outreach around ai-gtm-workflows.",
+      "reply_variants": {
+        "A": "Hi growth_lee, your post on ai-gtm-workflows stood out. Helix can watch demand signals, summarize pain points, and draft outreach in one loop so your team acts before leads go cold.",
+        "B": "Hi growth_lee, you described a common GTM gap: strong signals, weak follow-up speed. Helix turns those signals into prioritized insights and ready-to-send replies."
+      },
+      "selected_reply": "Hi growth_lee, you described a common GTM gap: strong signals, weak follow-up speed. Helix turns those signals into prioritized insights and ready-to-send replies.",
+      "posted": true,
+      "sent_at": "2026-04-24T21:43:36.394547+00:00",
+      "status": "sent"
+    }
+  ],
+  "helix:signals:run_1f73f6e3": [
+    {
+      "id": "sig_001",
+      "source": "reddit:r/startups",
+      "author": "founder_ash",
+      "content": "We keep missing product-qualified leads because our team cannot turn social chatter into outreach fast enough.",
+      "intent": "high",
+      "topic": "lead-capture"
+    },
+    {
+      "id": "sig_002",
+      "source": "reddit:r/sales",
+      "author": "revops_kim",
+      "content": "Looking for a way to summarize inbound demand signals and draft personalized follow-ups without building a huge GTM stack.",
+      "intent": "high",
+      "topic": "outreach-automation"
+    },
+    {
+      "id": "sig_003",
+      "source": "reddit:r/marketing",
+      "author": "growth_lee",
+      "content": "Anyone using AI agents to monitor pain points and suggest campaign tests? We need a lightweight workflow, not more tooling.",
+      "intent": "medium",
+      "topic": "ai-gtm-workflows"
+    }
+  ],
+  "helix:actions:run_1f73f6e3": [
+    {
+      "signal_id": "sig_001",
+      "strategy": "Prioritize high intent outreach around lead-capture.",
+      "reply_variants": {
+        "A": "Hi founder_ash, your post on lead-capture stood out. Helix can watch demand signals, summarize pain points, and draft outreach in one loop so your team acts before leads go cold.",
+        "B": "Hi founder_ash, you described a common GTM gap: strong signals, weak follow-up speed. Helix turns those signals into prioritized insights and ready-to-send replies."
+      },
+      "selected_reply": "Hi founder_ash, your post on lead-capture stood out. Helix can watch demand signals, summarize pain points, and draft outreach in one loop so your team acts before leads go cold.",
+      "run_id": "run_1f73f6e3",
+      "posted": true,
+      "sent_at": "2026-04-24T21:56:36.126490+00:00",
+      "status": "sent"
+    },
+    {
+      "signal_id": "sig_002",
+      "strategy": "Prioritize high intent outreach around outreach-automation.",
+      "reply_variants": {
+        "A": "Hi revops_kim, your post on outreach-automation stood out. Helix can watch demand signals, summarize pain points, and draft outreach in one loop so your team acts before leads go cold.",
+        "B": "Hi revops_kim, you described a common GTM gap: strong signals, weak follow-up speed. Helix turns those signals into prioritized insights and ready-to-send replies."
+      },
+      "selected_reply": "Hi revops_kim, your post on outreach-automation stood out. Helix can watch demand signals, summarize pain points, and draft outreach in one loop so your team acts before leads go cold.",
+      "run_id": "run_1f73f6e3",
+      "posted": true,
+      "sent_at": "2026-04-24T21:56:36.126688+00:00",
+      "status": "sent"
+    },
+    {
+      "signal_id": "sig_003",
+      "strategy": "Prioritize medium intent outreach around ai-gtm-workflows.",
+      "reply_variants": {
+        "A": "Hi growth_lee, your post on ai-gtm-workflows stood out. Helix can watch demand signals, summarize pain points, and draft outreach in one loop so your team acts before leads go cold.",
+        "B": "Hi growth_lee, you described a common GTM gap: strong signals, weak follow-up speed. Helix turns those signals into prioritized insights and ready-to-send replies."
+      },
+      "selected_reply": "Hi growth_lee, you described a common GTM gap: strong signals, weak follow-up speed. Helix turns those signals into prioritized insights and ready-to-send replies.",
+      "run_id": "run_1f73f6e3",
+      "posted": true,
+      "sent_at": "2026-04-24T21:56:36.126692+00:00",
+      "status": "sent"
+    }
+  ],
+  "helix:summary:run_1f73f6e3": {
+    "run_id": "run_1f73f6e3",
+    "status": "executed",
+    "signal_count": 3,
+    "action_count": 3,
+    "qualified_leads": 2
+  },
+  "helix:signals:run_55d82316": [
+    {
+      "id": "sig_001",
+      "source": "reddit:r/startups",
+      "author": "founder_ash",
+      "content": "We keep missing product-qualified leads because our team cannot turn social chatter into outreach fast enough.",
+      "intent": "high",
+      "topic": "lead-capture"
+    },
+    {
+      "id": "sig_002",
+      "source": "reddit:r/sales",
+      "author": "revops_kim",
+      "content": "Looking for a way to summarize inbound demand signals and draft personalized follow-ups without building a huge GTM stack.",
+      "intent": "high",
+      "topic": "outreach-automation"
+    },
+    {
+      "id": "sig_003",
+      "source": "reddit:r/marketing",
+      "author": "growth_lee",
+      "content": "Anyone using AI agents to monitor pain points and suggest campaign tests? We need a lightweight workflow, not more tooling.",
+      "intent": "medium",
+      "topic": "ai-gtm-workflows"
+    }
+  ],
+  "helix:actions:run_55d82316": [
+    {
+      "signal_id": "sig_001",
+      "strategy": "Prioritize high intent outreach around lead-capture.",
+      "reply_variants": {
+        "A": "Hi founder_ash, your post on lead-capture stood out. Helix can watch demand signals, summarize pain points, and draft outreach in one loop so your team acts before leads go cold.",
+        "B": "Hi founder_ash, you described a common GTM gap: strong signals, weak follow-up speed. Helix turns those signals into prioritized insights and ready-to-send replies."
+      },
+      "selected_reply": "Hi founder_ash, your post on lead-capture stood out. Helix can watch demand signals, summarize pain points, and draft outreach in one loop so your team acts before leads go cold.",
+      "run_id": "run_55d82316",
+      "posted": true,
+      "sent_at": "2026-04-24T22:04:36.558454+00:00",
+      "status": "sent"
+    },
+    {
+      "signal_id": "sig_002",
+      "strategy": "Prioritize high intent outreach around outreach-automation.",
+      "reply_variants": {
+        "A": "Hi revops_kim, your post on outreach-automation stood out. Helix can watch demand signals, summarize pain points, and draft outreach in one loop so your team acts before leads go cold.",
+        "B": "Hi revops_kim, you described a common GTM gap: strong signals, weak follow-up speed. Helix turns those signals into prioritized insights and ready-to-send replies."
+      },
+      "selected_reply": "Hi revops_kim, your post on outreach-automation stood out. Helix can watch demand signals, summarize pain points, and draft outreach in one loop so your team acts before leads go cold.",
+      "run_id": "run_55d82316",
+      "posted": true,
+      "sent_at": "2026-04-24T22:04:36.558662+00:00",
+      "status": "sent"
+    },
+    {
+      "signal_id": "sig_003",
+      "strategy": "Prioritize medium intent outreach around ai-gtm-workflows.",
+      "reply_variants": {
+        "A": "Hi growth_lee, your post on ai-gtm-workflows stood out. Helix can watch demand signals, summarize pain points, and draft outreach in one loop so your team acts before leads go cold.",
+        "B": "Hi growth_lee, you described a common GTM gap: strong signals, weak follow-up speed. Helix turns those signals into prioritized insights and ready-to-send replies."
+      },
+      "selected_reply": "Hi growth_lee, you described a common GTM gap: strong signals, weak follow-up speed. Helix turns those signals into prioritized insights and ready-to-send replies.",
+      "run_id": "run_55d82316",
+      "posted": true,
+      "sent_at": "2026-04-24T22:04:36.558667+00:00",
+      "status": "sent"
+    }
+  ],
+  "helix:summary:run_55d82316": {
+    "run_id": "run_55d82316",
+    "status": "executed",
+    "signal_count": 3,
+    "action_count": 3,
+    "qualified_leads": 2
+  },
+  "helix:signals:run_89a182b6": [
+    {
+      "id": "sig_001",
+      "source": "reddit:r/startups",
+      "author": "founder_ash",
+      "content": "We keep missing product-qualified leads because our team cannot turn social chatter into outreach fast enough.",
+      "intent": "high",
+      "topic": "lead-capture"
+    },
+    {
+      "id": "sig_002",
+      "source": "reddit:r/sales",
+      "author": "revops_kim",
+      "content": "Looking for a way to summarize inbound demand signals and draft personalized follow-ups without building a huge GTM stack.",
+      "intent": "high",
+      "topic": "outreach-automation"
+    },
+    {
+      "id": "sig_003",
+      "source": "reddit:r/marketing",
+      "author": "growth_lee",
+      "content": "Anyone using AI agents to monitor pain points and suggest campaign tests? We need a lightweight workflow, not more tooling.",
+      "intent": "medium",
+      "topic": "ai-gtm-workflows"
+    }
+  ],
+  "helix:actions:run_89a182b6": [
+    {
+      "signal_id": "sig_001",
+      "strategy": "Prioritize high intent outreach around lead-capture.",
+      "reply_variants": {
+        "A": "Hi founder_ash, your post on lead-capture stood out. Helix can watch demand signals, summarize pain points, and draft outreach in one loop so your team acts before leads go cold.",
+        "B": "Hi founder_ash, you described a common GTM gap: strong signals, weak follow-up speed. Helix turns those signals into prioritized insights and ready-to-send replies."
+      },
+      "selected_reply": "Hi founder_ash, your post on lead-capture stood out. Helix can watch demand signals, summarize pain points, and draft outreach in one loop so your team acts before leads go cold.",
+      "run_id": "run_89a182b6",
+      "posted": true,
+      "sent_at": "2026-04-24T22:09:14.747427+00:00",
+      "status": "sent"
+    },
+    {
+      "signal_id": "sig_002",
+      "strategy": "Prioritize high intent outreach around outreach-automation.",
+      "reply_variants": {
+        "A": "Hi revops_kim, your post on outreach-automation stood out. Helix can watch demand signals, summarize pain points, and draft outreach in one loop so your team acts before leads go cold.",
+        "B": "Hi revops_kim, you described a common GTM gap: strong signals, weak follow-up speed. Helix turns those signals into prioritized insights and ready-to-send replies."
+      },
+      "selected_reply": "Hi revops_kim, your post on outreach-automation stood out. Helix can watch demand signals, summarize pain points, and draft outreach in one loop so your team acts before leads go cold.",
+      "run_id": "run_89a182b6",
+      "posted": true,
+      "sent_at": "2026-04-24T22:09:14.747601+00:00",
+      "status": "sent"
+    },
+    {
+      "signal_id": "sig_003",
+      "strategy": "Prioritize medium intent outreach around ai-gtm-workflows.",
+      "reply_variants": {
+        "A": "Hi growth_lee, your post on ai-gtm-workflows stood out. Helix can watch demand signals, summarize pain points, and draft outreach in one loop so your team acts before leads go cold.",
+        "B": "Hi growth_lee, you described a common GTM gap: strong signals, weak follow-up speed. Helix turns those signals into prioritized insights and ready-to-send replies."
+      },
+      "selected_reply": "Hi growth_lee, you described a common GTM gap: strong signals, weak follow-up speed. Helix turns those signals into prioritized insights and ready-to-send replies.",
+      "run_id": "run_89a182b6",
+      "posted": true,
+      "sent_at": "2026-04-24T22:09:14.747605+00:00",
+      "status": "sent"
+    }
+  ],
+  "helix:summary:run_89a182b6": {
+    "run_id": "run_89a182b6",
+    "status": "executed",
+    "signal_count": 3,
+    "action_count": 3,
+    "qualified_leads": 2
+  }
+}
